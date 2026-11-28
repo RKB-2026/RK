@@ -106,7 +106,7 @@
   q.addEventListener("keydown", function (e) {
     if (e.key === "Enter") {
       var f = cards.filter(function (c) { return !c.classList.contains("hidden"); })[0];
-      if (f) window.open(f.href, "_blank", "noopener");
+      if (f) f.click();
     }
     if (e.key === "Escape") { q.value = ""; filter(); q.blur(); }
   });
