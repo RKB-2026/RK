@@ -86,6 +86,7 @@ var SIDEBAR = [
   { title: "Dev & Domains", links: [
     { icon:"🐙", name:"GitHub",           url:"https://github.com/" },
     { icon:"➕", name:"New Repository",   url:"https://github.com/new" },
+    { icon:"🐙", name:"GitHub Edit",           url:"https://github.com/RKB-2026/RK/edit/main/links.js" },
     { icon:"🌐", name:"Namecheap",        url:"https://www.namecheap.com/myaccount/" },
     { icon:"🏷️", name:"GoDaddy Domains",  url:"https://dcc.godaddy.com/domains" },
     { icon:"🖼️", name:"Canva",            url:"https://www.canva.com/" },
