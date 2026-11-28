@@ -22,8 +22,8 @@
 /* ---------- 1. TOP OF THE PAGE ---------- */
 var SITE = {
   small:   "Welcome back",              // small text above the title (changes with time of day automatically)
-  heading: "RK Behera · Command Deck",  // big title
-  footer:  "RK Behera · Personal launchpad"
+  heading: "RKB· Command Deck",  // big title
+  footer:  "RKB · Personal launchpad"
 };
 
 
