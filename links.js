@@ -94,7 +94,7 @@ var SIDEBAR = [
   ]},
 
   { title: "Energy & Markets", links: [
-    { icon:"🥇", name:"MCX Gold / Crude (INR)",     url:"https://www.mcxindia.com/market-data/market-watch" },
+    { icon:"🥇", name:"MCX Gold / Crude (INR)",     url:"https://www.mcxindia.com/market-data/heatmap" },
     { icon:"📉", name:"Nifty / NSE India",          url:"https://www.nseindia.com/" },
     { icon:"🇮🇳", name:"Nifty 50 (Google Finance)", url:"https://www.google.com/finance/quote/NIFTY_50:INDEXNSE" },
     { icon:"⚡", name:"IEX India",                  url:"https://www.iexindia.com/" },
