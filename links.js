@@ -50,7 +50,7 @@ var SECTIONS = [
   { title: "Social & Mail", cards: [
     { name:"Facebook", sub:"Social",       url:"https://www.facebook.com/", color:"#1877f2", letter:"f"  },
     { name:"X",        sub:"Social",       url:"https://x.com/",            color:"#9ca3af"               },
-    { name:"Reddit",        sub:"Social",       url:"https://www.reddit.com/",   color:"#ea4335"               },
+    { name:"Reddit",   sub:"Social",       url:"https://www.reddit.com/",   color:"#ea4335"               },
     { name:"LinkedIn", sub:"Professional", url:"https://www.linkedin.com/", color:"#0a66c2", letter:"in" },
     { name:"Gmail",    sub:"Inbox",        url:"https://mail.google.com/",  color:"#ea4335"               }
   ]},
